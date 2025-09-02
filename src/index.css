@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'Digital-7';
+  src: url('/src/assets/fonts/digital-7.ttf') format('truetype');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:  sans-serif;
+  font-weight: 400;
+}
