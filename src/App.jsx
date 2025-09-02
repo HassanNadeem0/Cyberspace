@@ -22,7 +22,7 @@ import DNSLookup from './components/CyberSecurity/DNSLookup';
 import SSLChecker from './components/CyberSecurity/SSLChecker';
 import ThreatIntel from './components/CyberSecurity/ThreatIntel';
 // import UserActivity from './components/Activity/UserActivity';
-import Downloader from './components/Downloader/downloader';
+import Downloader from "./components/Downloader/Downloader";
 import ErrorBoundary from './components/ErrorBoundary';
 import Space from './components/Cyberspace/Space';
 
