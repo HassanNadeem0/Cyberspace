@@ -201,10 +201,10 @@ const App = () => {
 
   const verifyTokenAndGetUser = async (token) => {
     try {
-      const response = await axios.get('http://127.0.0.1:5000/api/profile');
+      const response = await axios.get('http://13.59.45.194:5000/api/profile');
       const userData = response.data;
       
-      const roleResponse = await axios.get('http://127.0.0.1:5000/api/user/role');
+      const roleResponse = await axios.get('http://13.59.45.194:5000/api/user/role');
       const roleData = roleResponse.data;
       
       const updatedUser = {
@@ -228,10 +228,10 @@ const App = () => {
     axios.defaults.headers.common['Authorization'] = `Bearer ${data.access_token}`;
     
     try {
-      const response = await axios.get('http://127.0.0.1:5000/api/profile');
+      const response = await axios.get('http://13.59.45.194:5000/api/profile');
       const userData = response.data;
       
-      const roleResponse = await axios.get('http://127.0.0.1:5000/api/user/role');
+      const roleResponse = await axios.get('http://13.59.45.194:5000/api/user/role');
       const roleData = roleResponse.data;
       
       const updatedUser = {

@@ -26,7 +26,7 @@ const Login = ({ onLogin }) => {
 
     try {
       // Real API call to MongoDB backend
-      const response = await axios.post('http://127.0.0.1:5000/api/login', {
+      const response = await axios.post('http://13.59.45.194:5000/api/login', {
         username: formData.username,
         password: formData.password
       });

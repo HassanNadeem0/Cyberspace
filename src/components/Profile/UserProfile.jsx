@@ -16,7 +16,7 @@ const UserProfile = ({ user, onLogout }) => {
 
   const fetchSearchHistory = async () => {
     try {
-      const response = await axios.get('http://127.0.0.1:5000/api/search-history');
+      const response = await axios.get('http://13.59.45.194:5000/api/search-history');
       setSearchHistory(response.data.history || []);
     } catch (error) {
       console.error('Error fetching search history:', error);

@@ -36,7 +36,7 @@ const TraceRoute = ({ user }) => {
     setError(null);
 
     try {
-      const { data } = await axios.get(`http://127.0.0.1:5000/api/ip/${targetIP}`);
+      const { data } = await axios.get(`http://13.59.45.194:5000/api/ip/${targetIP}`);
       const trace = data.trace;
 
       const enrichedPositions = [];

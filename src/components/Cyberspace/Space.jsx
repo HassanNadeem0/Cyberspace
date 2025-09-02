@@ -12,7 +12,7 @@ const Space = () => {
 
   const fetchDownloads = async () => {
     try {
-      const response = await axios.get("http://127.0.0.1:5000/api/downloads");
+      const response = await axios.get("http://13.59.45.194:5000/api/downloads");
       setDownloads(response.data);
       console.log(response.data)
     } catch (error) {

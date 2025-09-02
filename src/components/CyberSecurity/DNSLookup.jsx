@@ -21,7 +21,7 @@ const DNSLookup = () => {
     setResults(null);
 
     try {
-      const {data} = await axios.post('http://127.0.0.1:5000/api/dns-lookup', { dns: domain });
+      const {data} = await axios.post('http://13.59.45.194:5000/api/dns-lookup', { dns: domain });
       console.log('DNS Lookup Results:', data);
       setLoading(false);
       setResults(data);

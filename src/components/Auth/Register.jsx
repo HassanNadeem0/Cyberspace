@@ -45,7 +45,7 @@ const Register = () => {
       }
 
       // Real API call to MongoDB backend
-      const response = await axios.post('http://127.0.0.1:5000/api/register', {
+      const response = await axios.post('http://13.59.45.194:5000/api/register', {
         username: formData.username,
         email: formData.email,
         password: formData.password

@@ -62,7 +62,7 @@ const Download = () => {
 
   const fetchTaskStatus = async (id = taskId) => {
     try {
-      const response = await axios.get(`http://127.0.0.1:5000/api/task_status/${id}`);
+      const response = await axios.get(`http://13.59.45.194:5000/api/task_status/${id}`);
       const data = response.data;
 
       setStatus(data.status);
@@ -95,7 +95,7 @@ const Download = () => {
     setStatus('starting');
 
     try {
-      const response = await axios.post('http://127.0.0.1:5000/api/start_download', {
+      const response = await axios.post('http://13.59.45.194:5000/api/start_download', {
         url: url,
         category: category
       });
@@ -111,7 +111,7 @@ const Download = () => {
 
   const pauseDownload = async () => {
     try {
-      await axios.post(`http://127.0.0.1:5000/api/pause_download/${taskId}`);
+      await axios.post(`http://13.59.45.194:5000/api/pause_download/${taskId}`);
       setStatus('paused');
     } catch (error) {
       console.error('Error pausing download:', error);
@@ -121,7 +121,7 @@ const Download = () => {
 
   const resumeDownload = async () => {
     try {
-      await axios.post(`http://127.0.0.1:5000/api/resume_download/${taskId}`);
+      await axios.post(`http://13.59.45.194:5000/api/resume_download/${taskId}`);
       setStatus('downloading');
     } catch (error) {
       console.error('Error resuming download:', error);
@@ -131,7 +131,7 @@ const Download = () => {
 
   const cancelDownload = async () => {
     try {
-      await axios.post(`http://127.0.0.1:5000/api/cancel_download/${taskId}`);
+      await axios.post(`http://13.59.45.194:5000/api/cancel_download/${taskId}`);
       setStatus('cancelled');
       setTaskId(null);
       setProgress(0);

@@ -11,7 +11,7 @@ export const useUserRole = () => {
       setIsLoading(true);
       setError(null);
       
-      const response = await axios.get('http://127.0.0.1:5000/api/user/role');
+      const response = await axios.get('http://13.59.45.194:5000/api/user/role');
       setUserRole(response.data.role);
     } catch (err) {
       console.error('Failed to fetch user role:', err);

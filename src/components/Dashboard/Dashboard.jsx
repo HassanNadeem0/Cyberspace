@@ -62,7 +62,7 @@ const Dashboard = ({ user }) => {
 
   const fetchUserActivity = async () => {
     try {
-      const response = await axios.get('http://127.0.0.1:5000/api/user-activity');
+      const response = await axios.get('http://13.59.45.194:5000/api/user-activity');
       setActivity(response.data);
     } catch (error) {
       console.error('Error fetching user activity:', error);
@@ -71,7 +71,7 @@ const Dashboard = ({ user }) => {
 
   const fetchSoftwareList = async () => {
     try {
-      const response = await axios.get('http://127.0.0.1:5000/api/software');
+      const response = await axios.get('http://13.59.45.194:5000/api/software');
       setSoftwareList(response.data.software || []);
     } catch (error) {
       console.error('Error fetching software list:', error);
@@ -81,15 +81,15 @@ const Dashboard = ({ user }) => {
   const fetchAnalyticsData = async () => {
     try {
       // Fetch search trends
-      const trendsResponse = await axios.get('http://127.0.0.1:5000/api/analytics/search-trends');
+      const trendsResponse = await axios.get('http://13.59.45.194:5000/api/analytics/search-trends');
       setChartData(trendsResponse.data);
       
       // Fetch search types
-      const typesResponse = await axios.get('http://127.0.0.1:5000/api/analytics/search-types');
+      const typesResponse = await axios.get('http://13.59.45.194:5000/api/analytics/search-types');
       setPieData(typesResponse.data);
       
       // Fetch real-time stats
-      const statsResponse = await axios.get('http://127.0.0.1:5000/api/analytics/real-time-stats');
+      const statsResponse = await axios.get('http://13.59.45.194:5000/api/analytics/real-time-stats');
       setRealTimeStats(statsResponse.data);
     } catch (error) {
       console.error('Error fetching analytics data:', error);
@@ -206,7 +206,7 @@ const Dashboard = ({ user }) => {
     formData.append('category', uploadForm.category);
 
     try {
-      await axios.post('http://127.0.0.1:5000/api/software/upload', formData, {
+      await axios.post('http://13.59.45.194:5000/api/software/upload', formData, {
         headers: {
           'Content-Type': 'multipart/form-data'
         }
@@ -232,7 +232,7 @@ const Dashboard = ({ user }) => {
 
   const handleDownload = async (softwareId, filename) => {
     try {
-      const response = await axios.get(`http://127.0.0.1:5000/api/software/download/${softwareId}`, {
+      const response = await axios.get(`http://13.59.45.194:5000/api/software/download/${softwareId}`, {
         responseType: 'blob'
       });
       
@@ -253,7 +253,7 @@ const Dashboard = ({ user }) => {
     if (!confirm('Are you sure you want to delete this software?')) return;
     
     try {
-      await axios.delete(`http://127.0.0.1:5000/api/software/${softwareId}`);
+      await axios.delete(`http://13.59.45.194:5000/api/software/${softwareId}`);
       fetchSoftwareList();
       alert('Software deleted successfully!');
     } catch (error) {
