@@ -4,7 +4,7 @@ import toast, { Toaster } from "react-hot-toast";
 import "./Downloader.css";
 
 
-const Downloader = () => {
+const Download = () => {
   const [url, setUrl] = useState('');
   const [taskId, setTaskId] = useState(null);
   const [status, setStatus] = useState('idle');
@@ -353,4 +353,4 @@ const Downloader = () => {
   );
 };
 
-export default Downloader;
+export default Download;
